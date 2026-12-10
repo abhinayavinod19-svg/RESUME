@@ -1,0 +1,93 @@
+{
+  "name": "A V Abhinaya Vinod",
+  "location": "Palakkad, Kerala, India",
+  "contact": {
+    "phone": "+91 9894319339",
+    "email": "abhinayavinod19@gmail.com",
+    "linkedin": "linkedin.com/in/a-v-abhinaya-vinod-330259375"
+  },
+  "summary": "Third-Year BTech Artificial Intelligence and Data Science student with a keen interest in Artificial Intelligence, Machine Learning, and emerging technologies. Possess a foundational knowledge of Python, data science, and AI concepts, with an enthusiasm for exploring and developing practical solutions to real-world problems. Eager to gain hands-on experience, enhance technical skills, and contribute to innovative projects while continuously learning and growing in the field of AI.",
+  "education": [
+    {
+      "institution": "Kathir College of Engineering",
+      "location": "Coimbatore, TN",
+      "degree": "B.Tech - Artificial Intelligence & Data Science",
+      "score": "CGPA: 8.35/10",
+      "years": "2024–2028"
+    },
+    {
+      "institution": "Mundur Higher Secondary School",
+      "location": "Palakkad, Kerala",
+      "degree": "HSC",
+      "score": "82%",
+      "years": "2022–2024"
+    },
+    {
+      "institution": "High School Katampazhipuram",
+      "location": "Palakkad, Kerala",
+      "degree": "SSLC",
+      "score": "92%",
+      "years": "2021–2022"
+    }
+  ],
+  "internships": [
+    {
+      "role": "Python Programming Intern",
+      "company": "CodeAlpha",
+      "location": "Lucknow",
+      "date": "Dec 2025",
+      "description": [
+        "Completed a Python Programming Internship, gaining practical experience in Python programming, problem-solving, and implementing Python-based projects."
+      ]
+    }
+  ],
+  "skills": {
+    "programming_languages": ["Python", "C (basics)", "Java (basics)", "HTML"],
+    "frameworks": ["Pandas", "NumPy", "Matplotlib"],
+    "algorithms": ["Machine Learning", "Artificial Intelligence", "Deep Learning", "Data Science"],
+    "tools_databases": ["MySQL"],
+    "platforms": ["VS Code", "GitHub", "Google Colab"],
+    "soft_skills": ["Problem Solving", "Adaptability", "Team work", "Self-Motivation"]
+  },
+  "projects": [
+    {
+      "title": "Cloud-Based Online File Storage System (CloudVault)",
+      "type": "Personal Project",
+      "technologies": ["Python", "Flask", "Firebase", "HTML", "CSS", "JavaScript"],
+      "description": [
+        "Developed a cloud-based file storage application that allows users to register, log in, and manage files through a web interface.",
+        "Implemented Firebase Authentication for user authentication and Firestore for file metadata management."
+      ]
+    },
+    {
+      "title": "Real-Time Object Detection and Voice Guidance System for Visually Impaired",
+      "type": "Academic Project",
+      "technologies": ["Python", "Computer Vision", "Speech Processing"],
+      "description": [
+        "Designed an AI-based system to detect and identify objects in real time using computer vision.",
+        "Proposed voice-based guidance to help visually impaired individuals identify surrounding objects and improve independent navigation."
+      ]
+    },
+    {
+      "title": "Heart Disease Prediction Using Logistic Regression",
+      "type": "Academic Project",
+      "technologies": ["Python", "Machine Learning", "Scikit-learn", "Pandas", "NumPy"],
+      "description": [
+        "Developed a machine learning model using Logistic Regression to predict the likelihood of heart disease based on patient health-related data.",
+        "Performed data preprocessing, model training, and evaluation to classify individuals into heart disease risk categories."
+      ]
+    }
+  ],
+  "extracurricular_activities": [
+    "Practicing classical dance, including Bharatanatyam and Mohiniyattam.",
+    "Actively participating in cultural activities and dance performances.",
+    "Interested in reading books and exploring creative activities."
+  ],
+  "certifications": [
+    { "name": "Basics of Python", "issuer": "Infosys Springboard" },
+    { "name": "Machine Learning for Beginners", "issuer": "Infosys Springboard" },
+    { "name": "Deep Learning with TensorFlow and PyTorch", "issuer": "Simplilearn SkillUp" },
+    { "name": "Data Analytics with Generative AI", "issuer": "Simplilearn SkillUp" },
+    { "name": "Gemini for Google Workspace", "issuer": "Google Cloud (Simplilearn SkillUp)" }
+  ]
+}
